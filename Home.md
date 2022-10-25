@@ -25,7 +25,7 @@ Step by step user guide:
 2. Launch PatchOrganizer
 3. Click Open and select your PRST file
 4. Reorganize patches the way you want by clic-drag-drop mouse manipulations (try Shift-clic and Command+clic to use multi-selection)
-5. When you're finished, click Export and chose a name.
+5. When you're finished, click Export and chose a filename.
 
 # Why is it risky?
 
