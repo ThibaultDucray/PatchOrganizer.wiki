@@ -24,3 +24,8 @@ It didn't happen to me, but that doesn't mean anything.
 
 There is no specification of the Ampero PRST file format, so I did it with reverse engineering on a few files. Nothing really sure.
 But today, it works.
+
+# Is it free?
+
+Yes, under the GPL - GNU GENERAL PUBLIC LICENSE.
+See https://www.gnu.org/licenses/gpl.txt
