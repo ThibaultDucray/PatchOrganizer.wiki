@@ -17,8 +17,15 @@ That's where PatchOrganizer starts: move patches inside a 99 patches long preset
 # How does it work?
 
 You use it at your own risk.
-What risks? corrupt your PRST files, or maybe corrupt your Ampero.
-It didn't happen to me, but that doesn't mean anything.
+<br/>What risks? corrupt your PRST files, or maybe corrupt your Ampero.
+<br/>It didn't happen to me, but that doesn't mean anything.
+
+Step by step user guide:
+1. Create a PRST file from Ampero Editor, containing all 99 patches.
+2. Launch PatchOrganizer
+3. Click Open and select your PRST file
+4. Reorganize patches the way you want by clic-drag-drop mouse manipulations (try Shift-clic and Command+clic to use multi-selection)
+5. When you're finished, click Export and chose a name.
 
 # Why is it risky?
 
