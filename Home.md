@@ -1,6 +1,6 @@
 # This is PatchOrganizer
 
-![patchorganizer](https://user-images.githubusercontent.com/44524965/197781402-e4704368-4e86-460d-9fac-ac5ae788aa5a.jpg)
+<img width="950" alt="patchorganizer101" src="https://user-images.githubusercontent.com/44524965/198074998-e6b0a12a-ff78-4262-a3ed-a313ca88db6d.png">
 
 # PatchOrganizer
 Patch organizer helper utility for Hotone Ampero(c) multieffect presets files.
@@ -19,7 +19,7 @@ That's where PatchOrganizer starts: move patches inside a 99 patches long preset
 1. Go to the [Release](https://github.com/ThibaultDucray/PatchOrganizer/releases/) section
 2. Download the application zip file
 3. From the Finder, unzip (uncompress) it
-4. Right clic on the application file
+4. Right click on the application file
 5. Chose "Open" and ignore the warnings if any
 # How does it work?
 
@@ -30,9 +30,9 @@ You use it at your own risk.
 Step by step user guide:
 1. Create a PRST file from Ampero Editor, containing all 99 patches.
 2. Launch PatchOrganizer
-3. Click Open and select your PRST file
-4. Reorganize patches the way you want by clic-drag-drop mouse manipulations (try Shift-clic and Command+clic to use multi-selection)
-5. When you're finished, click Export and chose a filename.
+3. Click "Open" and select your PRST file
+4. Reorganize patches the way you want by click-drag-drop mouse manipulations (try Shift-click and Command+click to use multi-selection)
+5. When you're finished, click "Save as" and chose a filename.
 
 # Why is it risky?
 
