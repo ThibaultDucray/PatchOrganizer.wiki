@@ -14,6 +14,13 @@ But there is one main feature missing in this software: moving and inserting pat
 
 That's where PatchOrganizer starts: move patches inside a 99 patches long preset file.
 
+# Installation
+
+1. Go to the [Release](https://github.com/ThibaultDucray/PatchOrganizer/releases/) section
+2. Download the application zip file
+3. From the Finder, unzip (uncompress) it
+4. Right clic on the application file
+5. Chose "Open" and ignore the warnings if any
 # How does it work?
 
 You use it at your own risk.
@@ -31,6 +38,11 @@ Step by step user guide:
 
 There is no specification of the Ampero PRST file format, so I did it with reverse engineering on a few files. Nothing really sure.
 But today, it works.
+
+# Was it tested?
+
+Yes, but only with Hotone Ampero One preset files. It should work well with Ampero preset files.
+<br/>Be sure to have your Ampero Editor updated with [the latest version](https://www.hotoneaudio.com/support/3).
 
 # Is it free?
 
