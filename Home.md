@@ -41,7 +41,7 @@ But today, it works.
 
 # Was it tested?
 
-Yes, but only with Hotone Ampero One preset files. It should work well with Ampero preset files.
+Yes, but only with Hotone Ampero (firmware v4.0, Editor v1.3.0 and v1.3.2) and Hotone Ampero One (firmware 1.2, Editor v1.3.0) preset files - special thanks to Davide B.
 <br/>Be sure to have your Ampero Editor updated with [the latest version](https://www.hotoneaudio.com/support/3).
 
 # Is it free?
