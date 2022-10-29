@@ -7,7 +7,7 @@ The file format was partially decoded, see below. Offsets and value may differ, 
 <b>0	See below 	  32	Header</b>
 0	TSRP              4	PRST : "Preset"
 4	05 BE 00 00*      4	48645 : Content size from offset 8 to 3 bytes before end of file (see Tail section). Value may differ but should be (filesize - 8 - 3)
-8	d-PM0 	          5	? Maybe 0MP-d, version of Ampero ?
+8	d-PM0 	          5	? Maybe 0MP-d, version of Ampero Editor ?
 13	01	          1	? Separator ?
 14	63 00 	          2	99 : number of patches in file
 16	00...00	          16	Filler ?
