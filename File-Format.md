@@ -33,6 +33,6 @@ The file format was partially decoded, see below. Offsets and value may differ, 
 1333	Next patch	...   Repeat description from offset 824
 ... ...
 <b>48653	See below	  3	Tail. Offset may differ but should be (filesize-3)</b>
-48653	01	          1	? Separator ?
-48653	06 0A*	          2	? Value may differ.
+48653	01	          1	? Separator or added bit ? (proved it is not a parity bit). On my Ampero: value is always 01, but I saw 00 in some files
+48653	06 0A*	          2	These 2 bytes (eg. 060A) represent the result of a 8bit checksum from offset 0 to offset (filesize-2).  byte 1 (eg. 06) is the high quartet (= 0xF & checksum >> 4) byte 2 (eg. 0A) is the low quartet (= 0xF & checksum ). Value may differ.
 </pre>
