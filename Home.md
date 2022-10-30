@@ -27,12 +27,14 @@ This software comes with no warranty. You use it at your own risk.
 <br/>What risks? corrupt your PRST files, or maybe corrupt your Ampero.
 <br/>It didn't happen to me, but that doesn't mean anything.
 
-Step by step user guide:
+Quick user guide:
 1. Create a PRST file from Ampero Editor, containing all 99 patches.
 2. Launch PatchOrganizer
 3. Click "Open" and select your PRST file
 4. Reorganize patches the way you want by click-drag-drop mouse manipulations (try Shift-click and Command+click to use multi-selection)
 5. When you're finished, click "Save as" and chose a filename.
+
+See [detailed manual here](https://github.com/ThibaultDucray/PatchOrganizer/wiki/User-Guide).
 
 # Why is it risky?
 
