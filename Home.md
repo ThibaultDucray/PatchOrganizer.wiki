@@ -38,8 +38,8 @@ See [detailed manual here](https://github.com/ThibaultDucray/PatchOrganizer/wiki
 
 # Why is it risky?
 
-There is no specification of the Ampero PRST file format, so I did it with reverse engineering on a few files. Nothing really sure.
-But today, it works.
+There is no specification of the [Ampero PRST file format](https://github.com/ThibaultDucray/PatchOrganizer/wiki/File-Format), so I did it with reverse engineering on a few files. Nothing really sure.
+<br/>But today, it works.
 
 # Was it tested?
 
