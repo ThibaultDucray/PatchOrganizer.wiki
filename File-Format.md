@@ -22,8 +22,8 @@ The file format was partially decoded, see below. Offsets and value may differ, 
 832	01  	          1	? Separator ?
 833	00 00 	          2	Patch position from 00 00 (=0 = position 1-1) to 63 00 (=99 = 33-3). Changing this value affects the ordering of the patch in Ampero.
 835	4B* 	          1	? Value may differ.
-836	Patch name*  	  32?	Name of patch. Seems to be a null terminated string (to be confirmed). Value may differ.
-868	undef 	          423*	Patch parameters. Length may differ but should be (sizeOfPatchDescription - 1 - 2 - 1 - 32)
+836	Patch name*  	  16?	Name of patch. Seems to be a null terminated string (to be confirmed). Value may differ.
+868	undef 	          439*	Patch parameters. Length may differ but should be (sizeOfPatchDescription - 1 - 2 - 1 - 16)
 1291	Next patch	  Repeat description from offset 824
 ... ...
 <b>1291	See below	  42*	Optional. In case of user IR</b>
