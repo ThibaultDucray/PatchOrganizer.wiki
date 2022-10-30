@@ -23,7 +23,7 @@ That's where PatchOrganizer starts: move patches inside a 99 patches long preset
 5. Chose "Open" and ignore the warnings if any
 # How does it work?
 
-You use it at your own risk.
+This software comes with no warranty. You use it at your own risk.
 <br/>What risks? corrupt your PRST files, or maybe corrupt your Ampero.
 <br/>It didn't happen to me, but that doesn't mean anything.
 
