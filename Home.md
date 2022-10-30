@@ -48,5 +48,5 @@ Yes, but only with Hotone Ampero (firmware v4.0, Editor v1.3.0 and v1.3.2) and H
 
 # Is it free?
 
-Yes, under the GPL - GNU GENERAL PUBLIC LICENSE.
+Yes, free and open source, under the GPL - GNU GENERAL PUBLIC LICENSE.
 See https://www.gnu.org/licenses/gpl.txt
