@@ -31,8 +31,8 @@ Use the mouse and/or keyboard to select the patches you want to move.
 Once selected, the patches can be drag-and-dropped anywhere you want in the list.
 <br/><img width="481" alt="image" src="https://user-images.githubusercontent.com/44524965/198902483-86261492-76eb-4fca-98b6-a6d7a981d07e.png">
 
-Since the file has not been reload, the bank and patch number (ie. 1.1 ... 33.3) remain the same, to help you understanding what you moved.
-<br/>If you're not happy with your modifications, you can reload the patch with the "Reload" button or equivalent "File" menu entry.
+Since the file has not been saved and loaded again, the bank and patch number (ie. 1.1 ... 33.3) remain the same, to help you understanding what you moved.
+<br/>If you're not happy with your modifications, you can reload the patches in their initial order with the "Reload" button or equivalent "File" menu entry.
 
 ## Renaming the patches - beta
 
@@ -44,7 +44,7 @@ This function is still beta, but it seems to work correctly.
 ## Saving the file
 
 Use the "Save as" button, or the "File" menu entry, and chose a file name.
-<br/> Your file is ready to be used by your Ampero. Import it in you Ampero with the help of the Ampero Editor.
+<br/> Your file is ready to be used by your Ampero. Import it in your Ampero with the help of the Ampero Editor.
 
 ## Troubles?
 
