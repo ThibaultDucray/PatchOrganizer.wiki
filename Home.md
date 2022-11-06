@@ -44,7 +44,7 @@ There is no specification of the [Ampero PRST file format](https://github.com/Th
 
 # Was it tested?
 
-Yes, but only with Hotone Ampero (firmware v4.0, Editor v1.3.0 and v1.3.2) and Hotone Ampero One (firmware v1.2, Editor v1.3.0) preset files. Special thanks to Davide B. for the Ampero files.
+Yes, but only with Hotone Ampero (firmware v4.0, Editor v1.3.0 and v1.3.2) and Hotone Ampero One (firmware v1.2, Editor v1.3.0) preset files. Special thanks to **Davide B.** for the Ampero files, for the beta testing and for the suggestions of features.
 <br/>Be sure to have your Ampero Editor updated with [the latest version](https://www.hotoneaudio.com/support/3).
 
 # Is it free?
