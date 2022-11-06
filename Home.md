@@ -1,6 +1,6 @@
-# This is PatchOrganizer
+# This is PatchOrganizer for Hotone Ampero (c) and Hotone Ampero One (c) guitar multieffects
 
-<img width="950" alt="patchorganizer101" src="https://user-images.githubusercontent.com/44524965/198074998-e6b0a12a-ff78-4262-a3ed-a313ca88db6d.png">
+![patchorganizer104](https://user-images.githubusercontent.com/44524965/200187448-b357577c-f382-4f9a-b82a-5d06fc073da9.jpg)
 
 # PatchOrganizer
 Patch organizer helper utility for Hotone Ampero(c) multieffect presets files.
@@ -29,10 +29,11 @@ This software comes with no warranty. You use it at your own risk.
 
 Quick user guide:
 1. Create a PRST file from Ampero Editor, containing all 99 patches.
-2. Launch PatchOrganizer
-3. Click "Open" and select your PRST file
-4. Reorganize patches the way you want by click-drag-drop mouse manipulations (try Shift-click and Command+click to use multi-selection)
-5. When you're finished, click "Save as" and chose a filename.
+2. Launch PatchOrganizer.
+3. Click "Open" and select your PRST file.
+4. Reorganize patches the way you want by click-drag-drop mouse manipulations (try Shift-click and Command+click to use multi-selection).
+5. If you want you can rename patches, export a patch to a single-patch PRST file, or replace a patch with one contained in a single-patch PRST file, thus managing your library of patches the way you want.
+6. When you're finished, click "Save as" and chose a filename.
 
 See [detailed manual here](https://github.com/ThibaultDucray/PatchOrganizer/wiki/User-Guide).
 
