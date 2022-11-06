@@ -43,7 +43,8 @@ You can rename the patches, by right-clicking or clicking again once it is selec
 
 ## Exporting 1 patch
 
-You like one of your patches but forgot to save it as a single-patch PRST file?
+This feature is the same than the “Export one patch” function of the Ampero Editor. We just thought it could be useful to have it here also, to easily use the “Replace” feature described below.
+<br/>You like one of your patches but forgot to save it as a single-patch PRST file?
 <br/>Select the desired patch in the list, then click the "Export" button (or in the "Patch" menu), chose a filename, and save it.
 <br/><img width="383" alt="image" src="https://user-images.githubusercontent.com/44524965/200187785-5f45db62-e12b-4d7a-a89a-3ebdf35aff0e.png">
 <br/>The resulting file can be imported in your Ampero or used by the function below.
