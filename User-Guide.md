@@ -34,12 +34,27 @@ Once selected, the patches can be drag-and-dropped anywhere you want in the list
 Since the file has not been saved and loaded again, the bank and patch number (ie. 1.1 ... 33.3) remain the same, to help you understanding what you moved.
 <br/>If you're not happy with your modifications, you can reload the patches in their initial order with the "Reload" button or equivalent "File" menu entry.
 
-## Renaming the patches - beta
+## Renaming the patches
 
 You can rename the patches, by right-clicking or clicking again once it is selected, on the name. Remember names are 16 characters long. Don't worry if you provide a name too long, it will be truncated without any warning.
 <br/><img width="331" alt="image" src="https://user-images.githubusercontent.com/44524965/198902661-2ecec775-4819-45c9-b3c5-70a800b55918.png">
 
-This function is still beta, but it seems to work correctly.
+## Exporting 1 patch
+
+You like one of your patches but forgot to save it as a single-patch PRST file?
+<br/>Select the desired patch in the list, then click the "Export" button (or in the "Patch" menu), chose a filename, and save it.
+<br/><img width="383" alt="image" src="https://user-images.githubusercontent.com/44524965/200187785-5f45db62-e12b-4d7a-a89a-3ebdf35aff0e.png">
+<br/>The resulting file can be imported in your Ampero or used by the function below.
+
+## Replacing 1 patch with another
+
+Want to replace a patch with another one?
+<br/>Simply select it in the list and click the "Replace" button (or in the "Patch" menu). Chose a file holding only 1 patch (created with the above function or with the Ampero Editor), and confirm the opening of the file.
+<br/>Your patch will be replaced by the new one.
+<img width="383" alt="image" src="https://user-images.githubusercontent.com/44524965/200188001-cdc0620e-5b53-464e-be1d-d603ee338c7e.png">
+<img width="383" alt="image" src="https://user-images.githubusercontent.com/44524965/200188010-1906e1d6-4585-4af3-a092-4c7b83ea79f6.png">
+
+You don't see these functions? Try downloading the (latest release)[https://github.com/ThibaultDucray/PatchOrganizer/releases/].
 
 ## Saving the file
 
