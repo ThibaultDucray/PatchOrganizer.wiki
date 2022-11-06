@@ -54,7 +54,7 @@ Want to replace a patch with another one?
 <br/><img width="383" alt="image" src="https://user-images.githubusercontent.com/44524965/200188001-cdc0620e-5b53-464e-be1d-d603ee338c7e.png">
 <br/><img width="383" alt="image" src="https://user-images.githubusercontent.com/44524965/200188010-1906e1d6-4585-4af3-a092-4c7b83ea79f6.png">
 
-You don't see these functions? Try downloading the [latest release](https://github.com/ThibaultDucray/PatchOrganizer/releases/).
+You don't see these features? Try downloading the [latest release](https://github.com/ThibaultDucray/PatchOrganizer/releases/).
 
 ## Saving the file
 
