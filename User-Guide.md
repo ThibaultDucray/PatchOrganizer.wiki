@@ -3,7 +3,9 @@
 ## Purpose
 
 This software helps you organize "Hotone Ampero" and "Hotone Ampero One" patches from a PRST file you exported with the help of the Ampero Editor. It can only handle the complete exports, ie. files containing 99 patches.
-<br/>It is build for MacOS.
+<br/>It is built for MacOS.
+
+![patchorganizer104](https://user-images.githubusercontent.com/44524965/200187448-b357577c-f382-4f9a-b82a-5d06fc073da9.jpg)
 
 ## Open a file
 
