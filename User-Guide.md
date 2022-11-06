@@ -7,7 +7,7 @@ This software helps you organize "Hotone Ampero" and "Hotone Ampero One" patches
 
 ![patchorganizer104](https://user-images.githubusercontent.com/44524965/200187448-b357577c-f382-4f9a-b82a-5d06fc073da9.jpg)
 
-## Open a file
+## Opening a file
 
 You can't start from an empty document. Open an existing PRST file from the "Open" button, or from the "File" menu, and the patches will appear in the window.
 <br/><img width="321" alt="image" src="https://user-images.githubusercontent.com/44524965/198902272-5cd37ddd-9d3a-439d-a9cf-21f04e3798c8.png">
@@ -24,7 +24,7 @@ Patches you created with a User IR are marked with a filled cabinet icon.
 Patches you created using factory IR are marked with an empty cabinet icon.
 <br/><img width="158" alt="image" src="https://user-images.githubusercontent.com/44524965/198902393-fe838652-52d1-4af8-b5be-b0be9b1082bf.png">
 
-## Reorder the patches
+## Reordering the patches
 
 Use the mouse and/or keyboard to select the patches you want to move.
 <br/>The Command and Shift keys help you select multiple patches, like in Finder.
@@ -66,7 +66,8 @@ Use the "Save as" button, or the "File" menu entry, and chose a file name.
 
 ## Troubles?
 
-If the Ampero says the file is not valid, first try to toggle the "File" menu entry named "Tail bit" to the "Inverted" option. If it does not work better, set it back to "Normal" and please forget this option.
+If the Ampero says the file is not valid…
+<br/>First try to toggle the "File" menu entry named "Tail bit" to the "Inverted" option. If it does not work better, set it back to "Normal" and please forget this option.
 <br/><img width="462" alt="image" src="https://user-images.githubusercontent.com/44524965/198902860-50b23563-8c3b-4075-a925-00e721e7deb0.png">
 
 Second, don't hesitate to send us the original and created files via the [Issues](https://github.com/ThibaultDucray/PatchOrganizer/issues) pages of this site, it will help us improve the software.
