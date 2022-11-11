@@ -3,7 +3,7 @@
 ## Purpose
 
 This software helps you organize "Hotone Ampero" and "Hotone Ampero One" patches from a PRST file you exported with the help of the Ampero Editor. It can only handle the complete exports, ie. files containing 99 patches.
-<br/>It is built for MacOS.
+<br/>It is built for MacOS and Windows. The screenshots below are taken from the Mac version, but only few differences exist between both versions.
 
 ![patchorganizer104](https://user-images.githubusercontent.com/44524965/200187448-b357577c-f382-4f9a-b82a-5d06fc073da9.jpg)
 
@@ -27,7 +27,7 @@ Patches you created using factory IR are marked with an empty cabinet icon.
 ## Reordering the patches
 
 Use the mouse and/or keyboard to select the patches you want to move.
-<br/>The Command and Shift keys help you select multiple patches, like in Finder.
+<br/>The Command / Control and Shift keys help you select multiple patches, like in Finder/ Explorer.
 <br/><img width="481" alt="image" src="https://user-images.githubusercontent.com/44524965/198902455-40c68611-5994-4fd9-a211-0b6d6c16a350.png">
 
 Once selected, the patches can be drag-and-dropped anywhere you want in the list.
@@ -38,13 +38,13 @@ Since the file has not been saved and loaded again, the bank and patch number (i
 
 ## Renaming the patches
 
-You can rename the patches, by right-clicking or clicking again once it is selected, on the name. Remember names are 16 characters long. Don't worry if you provide a name too long, it will be truncated without any warning.
+You can rename the patches, by right-clicking or clicking again once it is selected (double-click on Windows), on the name. Remember names are 16 characters long. Don't worry if you provide a name too long, it will be truncated without any warning.
 <br/><img width="331" alt="image" src="https://user-images.githubusercontent.com/44524965/198902661-2ecec775-4819-45c9-b3c5-70a800b55918.png">
 
 ## Exporting 1 patch
 
 This feature is the same than the “Export one patch” function of the Ampero Editor. We just thought it could be useful to have it here also, to easily use the “Replace” feature described below.
-<br/>You like one of your patches but forgot to save it as a single-patch PRST file?
+<br/>You like one of your patches but forgot to save it as a single-patch PRST file in the Ampero Editor?
 <br/>Select the desired patch in the list, then click the "Export" button (or in the "Patch" menu), chose a filename, and save it.
 <br/><img width="383" alt="image" src="https://user-images.githubusercontent.com/44524965/200187785-5f45db62-e12b-4d7a-a89a-3ebdf35aff0e.png">
 <br/>The resulting file can be imported in your Ampero or used by the function below.
