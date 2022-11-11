@@ -5,7 +5,7 @@
 # PatchOrganizer
 Patch organizer helper utility for Hotone Ampero(c) multieffect presets files.
 
-This is PatchOrganizer, a small tool that will help you organize your Ampero(c) presets files on your Mac computer.
+This is PatchOrganizer, a small tool that will help you organize your Ampero(c) presets files on your Mac or Windows computer.
 
 # What is it designed for?
 
@@ -18,7 +18,7 @@ That's where PatchOrganizer starts: move patches inside a 99 patches long preset
 
 1. Go to the [Release](https://github.com/ThibaultDucray/PatchOrganizer/releases/) section
 2. Download the application zip file
-3. From the Finder, unzip (uncompress) it
+3. From the Finder or Explorer, unzip (uncompress) it
 4. Right click on the application file
 5. Chose "Open" and ignore the warnings if any
 # How does it work?
@@ -50,4 +50,4 @@ Yes, but only with Hotone Ampero (firmware v4.0, Editor v1.3.0 and v1.3.2) and H
 # Is it free?
 
 Yes, free and open source, under the GPL - GNU GENERAL PUBLIC LICENSE.
-See https://www.gnu.org/licenses/gpl.txt
+<be/>See https://www.gnu.org/licenses/gpl.txt and https://www.qt.io/licensing/ (Qt is used only for the Windows version).
