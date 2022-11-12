@@ -1,7 +1,7 @@
 # This is PatchOrganizer for Hotone Ampero (c) and Hotone Ampero One (c) guitar multieffects
 
-![patchorganizer105mac - small](https://user-images.githubusercontent.com/44524965/201486681-1b5b9349-eb47-43e2-bcb3-28485b05cb32.jpeg)
-![patchorganizer105win - small](https://user-images.githubusercontent.com/44524965/201486691-1a34c2ad-4cf3-4ac4-820b-6c7839289649.jpeg)
+![patchorganizer105mac](https://user-images.githubusercontent.com/44524965/201486709-15437437-125c-429e-b1a0-dc8523a76e4d.jpg)
+![patchorganizer105win](https://user-images.githubusercontent.com/44524965/201486713-39a64cb9-0a6b-4e97-83a2-d6a8c0e602a3.jpg)
 
 # PatchOrganizer
 Patch organizer helper utility for Hotone Ampero(c) multieffect presets files.
